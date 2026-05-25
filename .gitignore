@@ -1,0 +1,5 @@
+# Ignorer les mots de passe
+odoo.conf
+*.log
+__pycache__/
+*.pyc
