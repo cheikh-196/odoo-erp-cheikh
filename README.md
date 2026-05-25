@@ -18,3 +18,4 @@ Installation complète d'Odoo 17 sur Ubuntu pour entreprise de fabrication.
 
 ## Installation
 Suivre le guide étape par étape fourni dans ce dépôt.
+# odoo-erp-cheikh
